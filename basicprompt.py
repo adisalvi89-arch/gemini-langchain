@@ -20,7 +20,9 @@ llm = ChatGoogleGenerativeAI(
 # Create a prompt
 messages = [
     HumanMessage(content="Explain LangChain to a data engineer in simple terms")
-]   
+] 
+
+print("Explain LangChain to a data engineer in simple terms")
 
 # Invoke model
 response = llm.invoke(messages)
